@@ -1,0 +1,165 @@
+/*Navigationsbaren längst upp//////////////////////////////////////////////////////////*/
+.topbar{
+    width: 100%;
+    scale: 105% 127%;
+    height: 10vh;
+    background-color: lightgray;
+    position: fixed;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.topbar>a{
+    text-decoration: none;
+    color: black;
+    font-size: 5vmin;
+    font-family:'Courier New', Courier, monospace;
+}
+.topbar>a:hover{
+    scale: 105%;
+    text-decoration-thickness:1vh;
+}
+#current_tab{
+    border-bottom: 1.5vh solid 	#0099FF;
+    
+}
+.spacer{
+    /*Navigationsbaren har position:fixed så vi behöver en spacer för att sidans innehåll inte ska börja inuti baren*/
+    height: 10vh;
+}
+
+/*Hem///////////////////////////////////////////////////////////////////////////////////*/
+#halsning{
+    width: 45%;
+    height: 30vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 5%;
+}
+#halsning *{
+    margin: 1.5vh;
+    font-size: 5vh;
+}
+#halsning>h1{
+    font-size: 10vh;
+    
+}
+.half_horisontal{
+    width: 50%;
+}
+#kontorsarbetare{
+    width: 45%;
+    margin-left: 5%;
+}
+.half_vertical{
+    margin-left: 15vw;
+    height: 50%;
+    width: 100%;
+    max-width: 50vw;
+}
+.half_vertical>*{
+    scale: 130%;
+}
+.lank_ruta_titel{
+    max-width: 30vw;
+}
+#lank_ruta{
+    position: relative;
+    right: 8%;
+    width: 20vw;
+    height: 8vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: lightgray;
+}
+.temp{
+    width: 30vw;
+    font-size: 3vmin;
+}
+
+/*Formulär///////////////////////////////////////////////////////////////////*/
+#top{
+    height: 10vh;
+    display: flex;
+    align-items: flex-end;
+}
+#lank_ruta_tillbaka{
+    width: 20vw;
+    height: 8vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: lightgray;
+}
+#top>h1{
+    margin: 0cm;
+    position: relative;
+    left: 20vw;
+    font-size: 5vh;
+}
+.height_50{
+    height: 50vh;
+}
+#horisontal_30{
+    width: 30vw;
+}
+#horisontal_70{
+    width: 70vw;
+}
+#formular_box{
+    flex-direction: column;
+    margin-right: 5%;
+    height: 100%;
+}
+
+/*fritid//////////////////////////////////////////////////////////////////////////////////////*/
+.center{
+    width: 50%;
+    margin-left: 25%;
+}
+
+/*utbildning////////////////////////////////////////////////////////////////////////////////////////////*/
+.border{
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+#link_color{
+    color: #0099FF;
+}
+#table_utbildning{
+    width: 50%;
+    height: 50vh;
+}
+#table_utbildning>*{
+    font-size: 3vw;
+}
+
+/*Om mig///////////////////////////////////////////////////////////////////////////////////////////////*/
+.scale_text{
+    font-size: 4vmin;
+}
+#big_table{
+    width: 70vw;
+    margin-left: 20vw;
+    table-layout: fixed;
+}
+.big_t{
+    text-align: center;
+}
+.box_300px{
+    max-width: 300px;
+    width: 300px;
+}
+
+/*flera ställen////////////////////////////////////////////////////////////////////////////*/
+#underline{
+    text-decoration: underline;
+}
+.box{
+    display: flex;
+}
+.underline{
+    text-decoration: underline;
+}
